@@ -20,6 +20,9 @@ menu:
         - name: Working papers
           url: workinprogress/
           weight: 2
+        - name: Work in progress
+          url: inprogress/
+          weight: 3
 
 params:
     homeTitle: "Alessandro Izzo | Economics Ph.D. Student at Boston College"
