@@ -3,8 +3,8 @@ title: "Locking In: Early Retirement as Insurance Against Policy Risk"
 date: 2026-03-30
 tags: ["retirement", "social security", "policy risk", "uncertainty", "pension reform"]
 author: ["Piera Bello", "Vincenzo Galasso", "Alessandro Izzo"]
-description: "In which we study whether workers retire early to lock in current pension rules before future reforms."
-summary: "In which we study whether workers retire early to lock in current pension rules before future reforms"
+description: "In which we study whether employees retire early to lock in current pension rules before future reforms."
+summary: "In which we study whether employees retire early to lock in current pension rules before future reforms"
 editPost:
     URL: "https://cepr.org/publications/dp21344"
     Text: "CEPR Discussion Paper No. 21344 (as \"Retirement Under Policy Uncertainty\")"
